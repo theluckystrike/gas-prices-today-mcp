@@ -3,11 +3,12 @@
   "name": "io.github.theluckystrike/gas-prices-today-mcp",
   "title": "Gas Prices Today MCP",
   "description": "Gas prices today from the EIA weekly survey: US, region, state and city, with year-ago change.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/gas-prices-today-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/gas-prices-today-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
